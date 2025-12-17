@@ -1,0 +1,38 @@
+# Node
+node_modules/
+pnpm-store/
+
+# Build outputs
+dist/
+build/
+coverage/
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Docker
+*.local.yml
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Tests
+jest-results/
